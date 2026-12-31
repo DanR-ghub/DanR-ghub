@@ -46,7 +46,3 @@ A platform for live Java programming sessions: join a lobby, solve tasks in the 
 **Analytics Engineer & Frontend Developer** in a student team. I built the first version of the web app (React, TypeScript): sign-in, the Java editor and submission review. Session analytics is next.
 
 [![codelobby.dev](./assets/codelobby.svg)](https://codelobby.dev) &nbsp; [![Source code](./assets/source-code.svg)](https://github.com/CodeLobbyStudio/codelobby-web)
-
----
-
-Power BI · DAX · Power Query (M) · SQL · PostgreSQL · DuckDB · dbt · Python · Git · GitHub Actions
