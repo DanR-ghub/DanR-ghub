@@ -1,8 +1,6 @@
-### Danylo Rohoza
+### Hi, I'm Danylo 👋
 
-**Power BI Developer at Nokia** · Algorithmic Computer Science at Wrocław University of Science and Technology
-
-I build Power BI reports and data models and use Dataflows and Power Query to bring in data from APIs. In my own projects, I work with SQL, dbt and Python.
+I build Power BI reports and data models for managers, technical teams and clients, and Dataflows that bring in data from APIs. In my own projects, I take data from raw files to a finished report with SQL, dbt and Python.
 
 [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/danylo-rohoza/) &nbsp; [![PL-300 credential](./assets/pl-300.svg)](https://learn.microsoft.com/en-us/users/rogodan-2938/credentials/3c6bf5323d28edde)
 
