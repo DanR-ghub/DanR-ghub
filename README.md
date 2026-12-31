@@ -27,7 +27,7 @@ How often does rerunning a failed software check help, and what does it cost? Da
 
 **Olist Sales and Logistics**
 
-A six-page Power BI report on 96,000 orders. 54% of the reviews of late orders gave 1 star, against 7% for on-time orders.
+A six-page Power BI report on 96,000 orders from a Brazilian e-commerce platform. 54% of the reviews of late orders gave 1 star, against 7% for on-time orders.
 
 `PostgreSQL` `Star schema` `DAX` `Power BI`
 
