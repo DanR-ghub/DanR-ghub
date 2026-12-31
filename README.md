@@ -12,7 +12,7 @@ I build Power BI reports and data models for managers, technical teams and clien
 
 <a href="https://danr-ghub.github.io/ci-reliability-analytics/"><img src="https://raw.githubusercontent.com/DanR-ghub/ci-reliability-analytics/main/docs/images/rerun-report.jpg" alt="CI Reliability Analytics report in Power BI"></a>
 
-**CI Reliability Analytics**
+**CI Reliability Analytics** · *in progress*
 
 How often does rerunning a failed software check help, and what does it cost? Data from ten open-source projects, including VS Code and PyTorch, refreshed every week.
 
