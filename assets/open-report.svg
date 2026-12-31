@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="38" viewBox="0 0 156 38" role="img" aria-label="Open the report">
+  <rect x="0.5" y="0.5" width="155" height="37" rx="18.5" fill="#F2C811" stroke="#D9B20A"/>
+  <g transform="translate(14 11)"><g fill="#1F1F1F"><rect x="1" y="8" width="3.6" height="7" rx="1"/><rect x="6.2" y="4.5" width="3.6" height="10.5" rx="1"/><rect x="11.4" y="1" width="3.6" height="14" rx="1"/></g></g>
+  <text x="37" y="23.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" fill="#1F1F1F">Open the report</text>
+</svg>
